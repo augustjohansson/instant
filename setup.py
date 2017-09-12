@@ -28,12 +28,12 @@ if platform.system() == "Windows" or "bdist_wininst" in sys.argv:
         batch_files.append(batch_file)
     scripts.extend(batch_files)
 
-version = "2017.1.0"
+version = "2017.1.0.post1"
 
 url = "https://bitbucket.org/fenics-project/instant/"
 tarball = None
 if not 'dev' in version:
-    tarball = url + "downloads/instant-%s.tar.gz" % version
+    tarball = url + "downloads/fenics-instant-%s.tar.gz" % version
 
 CLASSIFIERS = """\
 Development Status :: 5 - Production/Stable
