@@ -22,7 +22,7 @@
 
 # Utilities for directory handling:
 
-from six import string_types
+string_types = str
 import os
 import sys
 import errno

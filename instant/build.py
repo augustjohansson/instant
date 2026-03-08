@@ -22,8 +22,8 @@
 #
 # Alternatively, Instant may be distributed under the terms of the BSD license.
 
-import six
-from six import string_types
+
+string_types = str
 
 import io, os, sys, shutil, glob, errno
 from itertools import chain

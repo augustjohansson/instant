@@ -20,7 +20,7 @@
 #
 # Alternatively, Instant may be distributed under the terms of the BSD license.
 
-from six import string_types
+string_types = str
 import io, logging, os, platform, sys
 
 # Logging wrappers

@@ -23,7 +23,7 @@
 # Alternatively, Instant may be distributed under the terms of the BSD
 # license.
 
-from six import string_types
+string_types = str
 import os
 from .output import get_status_output
 import re

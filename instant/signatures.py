@@ -19,7 +19,7 @@
 #
 # Alternatively, Instant may be distributed under the terms of the BSD license.
 
-from six import string_types
+string_types = str
 import io
 import hashlib
 from .output import instant_assert, instant_debug, instant_error
